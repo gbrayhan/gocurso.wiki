@@ -1,2 +1,3 @@
-- **Conctacto** : gbrayhan@gmail.com
-- :earth_africa: [Home](https://github.com/gbrayhan/gocurso/wiki)
+- PLatzi [Curso de Programación en Go](https://platzi.com/clases/go-basico/)
+- Conctacto : gbrayhan@gmail.com
+- [Home](https://github.com/gbrayhan/gocurso/wiki)
