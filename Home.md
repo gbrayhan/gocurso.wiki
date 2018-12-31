@@ -2,4 +2,4 @@
 
 Este curso tiene la finalidad de impartir los conocimientos básicos e intermedios del lenguaje de programación de **go**.    
   
-![Golang](https://i.ibb.co/Stc2B4G/go.png =250px)  
+![Golang](https://i.ibb.co/Stc2B4G/go.png)  
