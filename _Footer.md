@@ -1,3 +1,3 @@
 - Conctacto : gbrayhan@gmail.com
-- PLatzi [Curso de Programación en Go](https://platzi.com/clases/go-basico/)
+- Platzi [Curso de Programación en Go](https://platzi.com/clases/go-basico/)
 - [Pagina Principal](https://github.com/gbrayhan/gocurso/wiki)
