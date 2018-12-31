@@ -6,4 +6,4 @@ Este curso tiene la finalidad de impartir los conocimientos básicos e intermedi
 
 ## Temario
 
-[Introduccion y Funciones](Introduccion y Funciones)
+[Introduccion y Funciones](https://github.com/gbrayhan/gocurso/wiki/Introduccion-y-Funciones)
