@@ -1,2 +1,2 @@
-**Conctacto** :  gbrayhan@gmail.com
-[Home](https://github.com/gbrayhan/gocurso/wiki)
+- **Conctacto** :  gbrayhan@gmail.com
+- [Home](https://github.com/gbrayhan/gocurso/wiki)
