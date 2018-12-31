@@ -1,2 +1,2 @@
 - **Conctacto** : gbrayhan@gmail.com
-- :page_facing_up: : [Home](https://github.com/gbrayhan/gocurso/wiki)
+- :earth_africa: [Home](https://github.com/gbrayhan/gocurso/wiki)
