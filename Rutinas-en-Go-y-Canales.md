@@ -17,10 +17,10 @@ func main() {
 }
 ```  
   
-## Canales en **go**  
-Nos permiten trabajar de una manera correcta con las **gorutines**.  
-
-
+# Canales en **go**
+  
+Los canales nos ayudan a trabar mejor con las **gorutines**, a continuacion mostraremos como se implementan los chanels en nuestras rutinas de go.  
+ 
 ```golang
 package main
 
@@ -57,8 +57,5 @@ func main() {
 	close(ch2)
 }
 ```  
-# Canales en **go**
 
-
-Los canales nos ayudan a trabar mejor con las **gorutines**, a continuacion mostraremos como se implementan los chanels en nuestras rutinas de go.  
   
